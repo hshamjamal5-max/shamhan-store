@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vegetables Section</title>
+    <link rel="stylesheet" href="/CSS/index.css">
+    <link rel="icon" type="image/png" href="/PHOTO/1755866020564.jpg">
+    <script defer>
+        // JavaScript لتشغيل الهامبرجر
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.querySelector(".hamburger");
+            const navLinks = document.querySelector(".nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+                hamburger.classList.toggle("open");
+
+                // حركة الـ X
+                hamburger.children[0].classList.toggle("rotate1");
+                hamburger.children[1].classList.toggle("fade");
+                hamburger.children[2].classList.toggle("rotate2");
+            });
+        });
+    </script>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/HTML/index.html" class="nav-logo">SHAMHAN Store</a>
+            <div class="nav-links">
+                <a href="/HTML/index.html">Home</a>
+                <a href="/HTML/Vegetables.html">Vegetables</a>
+                <a href="/HTML/Fruits.html">Fruits</a>
+                <a href="/HTML/Dairy.html">Dairy</a>
+                <a href="/HTML/meat.html">Meat</a>
+            </div>
+            <!-- زر الهامبرجر -->
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- المحتوى -->
+    <center>
+        <img src="/PHOTO/1755866020564.jpg" width="250"><br>
+        <h1>Fresh Vegetables Section</h1>
+        <p>Enjoy the best organic and local vegetables at competitive prices!</p>
+
+        <h2>Seasonal Vegetables</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756841897288.jpg" width="150"><br>
+                    <h3>Tomatoes</h3>
+                    <p>Per KG <strong>6 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756842034168.jpg" width="150"><br>
+                    <h3>Cucumbers</h3>
+                    <p>Per KG <strong>5 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756842137916.jpg" width="150"><br>
+                    <h3>Bell Peppers</h3>
+                    <p>Per KG <strong>10 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756842237674.jpg" width="150"><br>
+                    <h3>Zucchini</h3>
+                    <p>Per KG <strong>8 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Root Vegetables</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756842398228.jpg" width="150"><br>
+                    <h3>Carrots</h3>
+                    <p>Per KG <strong>4 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756842468692.jpg" width="150"><br>
+                    <h3>Potatoes</h3>
+                    <p>Per KG <strong>3 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756842490037.jpg" width="150"><br>
+                    <h3>Onions</h3>
+                    <p>Per KG <strong>2.5 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756842660319.jpg" width="150"><br>
+                    <h3>Garlic</h3>
+                    <p>Per head <strong>3 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Leafy Greens & Herbs</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756842709065.jpg" width="150"><br>
+                    <h3>Spinach</h3>
+                    <p>Per bunch <strong>8 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756843431765.jpg" width="150"><br>
+                    <h3>Lettuce</h3>
+                    <p>Per head <strong>4 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756843495936.jpg" width="150"><br>
+                    <h3>Parsley</h3>
+                    <p>Per bunch <strong>3 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1756843556547.jpg" width="150"><br>
+                    <h3>Mint</h3>
+                    <p>Per bunch <strong>3 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Cruciferous Vegetables</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1756843556547.jpg" width="150"><br>
+                    <h3>Broccoli</h3>
+                    <p>Per head <strong>12 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757001894237.jpg" width="150"><br>
+                    <h3>Cauliflower</h3>
+                    <p>Per head <strong>10 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+    </center>
+
+    <br>
+    <hr>
+    <footer>
+        <p>&copy; 2025 All Rights Reserved | Vegetables Market</p>
+    </footer>
+
+</body>
+</html>

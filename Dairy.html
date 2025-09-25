@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dairy Section</title>
+    <link rel="stylesheet" href="/CSS/index.css">
+    <link rel="icon" type="image/png" href="/PHOTO/1755866020564.jpg">
+    <script defer>
+        // JavaScript لتشغيل الهامبرجر
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.querySelector(".hamburger");
+            const navLinks = document.querySelector(".nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+                hamburger.classList.toggle("open");
+
+                // حركة الـ X
+                hamburger.children[0].classList.toggle("rotate1");
+                hamburger.children[1].classList.toggle("fade");
+                hamburger.children[2].classList.toggle("rotate2");
+            });
+        });
+    </script>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/HTML/index.html" class="nav-logo">SHAMHAN Store</a>
+            <div class="nav-links">
+                <a href="/HTML/index.html">Home</a>
+                <a href="/HTML/Vegetables.html">Vegetables</a>
+                <a href="/HTML/Fruits.html">Fruits</a>
+                <a href="/HTML/Dairy.html">Dairy</a>
+                <a href="/HTML/meat.html">Meat</a>
+               
+            </div> <!-- اغلاق nav-links -->
+
+            <!-- زر الهامبرجر -->
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </div> <!-- اغلاق nav-container -->
+    </nav>
+
+    <!-- المحتوى -->
+    <center>
+        <img src="/PHOTO/1755866020564.jpg" width="200"><br>
+        <h1>Dairy Products Section</h1>
+        <p>Explore our wide range of fresh cheeses, milk, and yogurt!</p>
+
+        <h2>Cheese Offers</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007396895.jpg" width="150"><br>
+                    <h3>Feta Cheese</h3>
+                    <p>Per container <strong>12 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757007416528.jpg" width="150"><br>
+                    <h3>Mozzarella Cheese</h3>
+                    <p>Per pack <strong>15 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007445788.jpg" width="150"><br>
+                    <h3>Cheddar Cheese</h3>
+                    <p>Per block <strong>22 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757007521094.jpg" width="150"><br>
+                    <h3>Cream Cheese</h3>
+                    <p>Per container <strong>9 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Milk and Yogurt</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007608346.jpg" width="150"><br>
+                    <h3>Fresh Milk</h3>
+                    <p>Per liter <strong>7 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757007680471.jpg" width="150"><br>
+                    <h3>Greek Yogurt</h3>
+                    <p>Per cup <strong>6 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007728713.jpg" width="150"><br>
+                    <h3>Flavored Milk</h3>
+                    <p>Per bottle <strong>4 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757007811722.jpg" width="150"><br>
+                    <h3>Drinking Yogurt</h3>
+                    <p>Per bottle <strong>5 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+
+        <br><br>
+
+        <h2>Butter and Cream</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007880318.jpg" width="150"><br>
+                    <h3>Salted Butter</h3>
+                    <p>Per pack <strong>18 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757007978182.jpg" width="150"><br>
+                    <h3>Whipping Cream</h3>
+                    <p>Per container <strong>11 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/PHOTO/1757007994153.jpg" width="150"><br>
+                    <h3>Sour Cream</h3>
+                    <p>Per container <strong>9 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+                <td>
+                    <img src="/PHOTO/1757008066995.jpg" width="150"><br>
+                    <h3>Ghee</h3>
+                    <p>Per jar <strong>25 SAR</strong></p>
+                    <form><input type="submit" value="Add to Cart"></form>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <br><hr>
+    <footer>
+        <p>&copy; 2025 All Rights Reserved | Dairy Market</p>
+    </footer>
+
+</body>
+</html>

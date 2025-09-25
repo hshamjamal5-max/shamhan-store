@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kids Clothing Section</title>
+    <link rel="stylesheet" href="/CSS/index.css">
+    <link rel="icon" type="image/png" href="/PHOTO/1755866020564.jpg">
+
+    
+    <script defer>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const navLinks = document.getElementById("nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+                hamburger.classList.toggle("open");
+
+               
+                hamburger.children[0].classList.toggle("rotate1");
+                hamburger.children[1].classList.toggle("fade");
+                hamburger.children[2].classList.toggle("rotate2");
+            });
+        });
+    </script>
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="/HTML/index.html" class="nav-logo">SHAMHAN Store</a>
+        <div class="nav-links" id="nav-links">
+            <a href="/HTML/index.html">Home</a>
+            <a href="/HTML/Clothing.html">Clothing</a>
+            <a href="/HTML/Men.html">Men</a>
+            <a href="/HTML/Women.html">Women</a>
+            <a href="/HTML/kids_clothes.html">Kids</a>
+            <a href="/HTML/Accessories.html">Accessories</a>
+        </div> 
+
+      
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div> 
+</nav>
+
+<center>
+    <img src="/PHOTO/1755866020564.jpg" width="200"><br>
+    <h1>Kids Clothing Section</h1>
+    <p>Shop our colorful and comfortable kids wear collection!</p>
+
+    <h2>T-Shirts</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/1758135038653.jpg" width="150"><br>
+                <h3>Cartoon T-Shirt</h3>
+                <p>Price <strong>35 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/1758135564560.jpg" width="150"><br>
+                <h3>Colorful T-Shirt</h3>
+                <p>Price <strong>40 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Pants & Shorts</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/1758134424014.jpg" width="150"><br>
+                <h3>Jeans for Kids</h3>
+                <p>Price <strong>55 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/1758134482759.jpg" width="150"><br>
+                <h3>Summer Shorts</h3>
+                <p>Price <strong>30 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Shoes</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/1758134607209.jpg" width="150"><br>
+                <h3>Sport Shoes</h3>
+                <p>Price <strong>75 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/1758134780517.jpg" width="150"><br>
+                <h3>Casual Shoes</h3>
+                <p>Price <strong>65 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <p><a href="Clothing.html">Back to Home</a></p>
+
+    <hr>
+    <p>2025 SHAMHAN Store. All rights reserved.</p>
+</center>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discounts Section</title>
+    <link rel="stylesheet" href="/CSS/index.css">
+    <link rel="icon" type="image/png" href="/PHOTO/1755866020564.jpg">
+
+    <!-- جافا سكريبت للهامبرجر داخل الصفحة -->
+    <script defer>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const navLinks = document.getElementById("nav-links");
+
+            hamburger.addEventListener("click", () => {
+                navLinks.classList.toggle("active");
+                hamburger.classList.toggle("open");
+
+                // حركة الـ X
+                hamburger.children[0].classList.toggle("rotate1");
+                hamburger.children[1].classList.toggle("fade");
+                hamburger.children[2].classList.toggle("rotate2");
+            });
+        });
+    </script>
+</head>
+<body>
+
+<!-- شريط التنقل -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">SHAMHAN Store</a>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="Clothing.html">Clothing</a>
+            <a href="Food.html">Food</a>
+            <a href="Discounts.html">Discounts</a>
+        </div>
+
+        <!-- زر الهامبرجر -->
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</nav>
+
+<!-- المحتوى -->
+<center>
+    <img src="/PHOTO/1755866020564.jpg" width="200"><br>
+    <h1>Discounts Section</h1>
+    <p>Enjoy the best offers on clothing and food for a limited time!</p>
+
+    <h2>Clothing Offers</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/1756838970708.jpg" width="150"><br>
+                <h3>Men's Shirt</h3>
+                <p><del>150 SAR</del> <strong>99 SAR</strong></p>
+                <form><input type="submit" value="Buy Now"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/1756839424037.jpg" width="150"><br>
+                <h3>Women's Dress</h3>
+                <p><del>300 SAR</del> <strong>199 SAR</strong></p>
+                <form><input type="submit" value="Buy Now"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Food Offers</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/1756839605151.jpg" width="150"><br>
+                <h3>Beef Burger</h3>
+                <p><del>40 SAR</del> <strong>25 SAR</strong></p>
+                <form><input type="submit" value="Order Now"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/1756839792108.jpg" width="150"><br>
+                <h3>Medium Pizza</h3>
+                <p><del>60 SAR</del> <strong>39 SAR</strong></p>
+                <form><input type="submit" value="Order Now"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <p><a href="index.html">Back to Home</a></p>
+
+    <hr>
+    <p>© 2025 All Rights Reserved | Discounts Store</p>
+</center>
+
+</body>
+</html>

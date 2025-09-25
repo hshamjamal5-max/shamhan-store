@@ -1,0 +1,116 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meat Section</title>
+    <link rel="stylesheet" href="/CSS/index.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="food.html" class="nav-logo">SHAMHAN Store</a>
+
+        <div class="nav-links">
+            <a href="/HTML/food.html">Food</a>
+            <a href="/HTML/meat.html">Meat</a>
+            <a href="/HTML/Dairy.html">Dairy</a>
+            <a href="/HTML/Vegetables.html">Vegetables</a>
+            <a href="/HTML/Fruits.html">Fruits</a>
+        </div>
+
+        <div class="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</nav>
+
+<center>
+    <img src="/PHOTO/1755866020564.jpg" width="200"><br>
+    <h1>Meat Products Section</h1>
+    <p>Discover our fresh beef, lamb, and chicken selection!</p>
+
+    <h2>Beef</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-١٩١٩٠٩_Google.jpg" width="150"><br>
+                <h3>Steak Beef</h3>
+                <p>Per kilo <strong>25 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-١٩١٨٤٢_Google.jpg" width="150"><br>
+                <h3>Ground Beef</h3>
+                <p>Per kilo <strong>22 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Lamb</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-١٩٥٣٢٦_Google.jpg" width="150"><br>
+                <h3>Fresh Lamb</h3>
+                <p>Per kilo <strong>30 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-١٩١٨٥٧_Google.jpg" width="150"><br>
+                <h3>Lamb Chops</h3>
+                <p>Per kilo <strong>35 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <h2>Chicken</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-٢٠٠٢٣٨_Google.jpg" width="150"><br>
+                <h3>Whole Chicken</h3>
+                <p>Per piece <strong>15 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+            <td>
+                <img src="/PHOTO/Screenshot_٢٠٢٥٠٩١٧-٢٠٠٢٥٣_Google.jpg" width="150"><br>
+                <h3>Chicken Breast</h3>
+                <p>Per kilo <strong>18 SAR</strong></p>
+                <form><input type="submit" value="Add to Cart"></form>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <p><a href="food.html">Back to Home</a></p>
+    <hr>
+    <p>2025 SHAMHAN Store. All rights reserved.</p>
+</center>
+
+<script>
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+
+hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+
+    hamburger.children[0].classList.toggle('rotate1');
+    hamburger.children[1].classList.toggle('fade');
+    hamburger.children[2].classList.toggle('rotate2');
+});
+</script>
+
+</body>
+</html>
+
